@@ -1,0 +1,120 @@
+// const students = [
+//   { name: "Elvin", grade: 91, age: 19 },
+//   { name: "Leyla", grade: 45, age: 21 },
+//   { name: "Aysel", grade: 78, age: 17 },
+//   { name: "Kamran", grade: 39, age: 18 },
+//   { name: "Rəşad", grade: 65, age: 23 },
+// ];
+
+// const passedStudents = students.filter((s) => s.grade > 60);
+
+// passedStudents.forEach((s) => console.log(s.name));
+// //task 1
+
+// const students = [
+//   { name: "Elvin", grade: 91, age: 19 },
+//   { name: "Leyla", grade: 45, age: 21 },
+//   { name: "Aysel", grade: 78, age: 17 },
+//   { name: "Kamran", grade: 39, age: 18 },
+//   { name: "Rəşad", grade: 65, age: 23 },
+// ];
+
+
+// let maxGrade = 0;
+// let topStudent = "";
+
+// for (let i = 0; i < students.length; i++) {
+//   if (students[i].grade > maxGrade) {
+//     maxGrade = students[i].grade;
+//     topStudent = students[i].name;
+//   }
+// }
+
+
+// console.log("Ən yüksək nəticə toplayan tələbə:", topStudent);
+//task 2
+
+// const students = [
+//   { name: "Elvin", grade: 91, age: 19 },
+//   { name: "Leyla", grade: 45, age: 21 },
+//   { name: "Aysel", grade: 78, age: 17 },
+//   { name: "Kamran", grade: 39, age: 18 },
+//   { name: "Rəşad", grade: 65, age: 23 },
+// ];
+
+
+// let totalGrade = 0;
+// for (let i = 0; i < students.length; i++) {
+//   totalGrade += students[i].grade;
+// }
+// let averageGrade = totalGrade / students.length;
+
+
+// console.log("Ballarin ortalamasi:", averageGrade);
+// //task 3
+// 
+//task 4
+
+// const students = [
+//   { name: "Elvin", grade: 91, age: 19 },
+//   { name: "Leyla", grade: 45, age: 21 },
+//   { name: "Aysel", grade: 78, age: 17 },
+//   { name: "Kamran", grade: 39, age: 18 },
+//   { name: "Rəşad", grade: 65, age: 23 },
+// ];
+
+// for (let i = 0; i < students.length; i++) {
+//   const score = students[i].grade;
+//   let gradeDesc;
+
+//   if (score > 85) {
+//     gradeDesc = "Əla";
+//   } else if (score >= 50) {
+//     gradeDesc = "Yaxşı";
+//   } else {
+//     gradeDesc = "Zəif";
+//   }
+
+//   console.log(`${students[i].name} → ${gradeDesc}`);
+// }
+//task 5
+// const students = [
+//   { name: "Elvin", grade: 91, age: 19 },
+//   { name: "Leyla", grade: 45, age: 21 },
+//   { name: "Aysel", grade: 78, age: 17 },
+//   { name: "Kamran", grade: 39, age: 18 },
+//   { name: "Rəşad", grade: 65, age: 23 },
+// ];
+
+// const filteredStudents = students.filter((s) => s.grade > 50 && s.age < 20);
+
+// filteredStudents.forEach((s) => console.log(s.name));
+// //task 6
+
+// let products = ["süd", "çörək", "yumurta", "qatıq", "pendir"];
+
+// products.push("kərə yağı", "bal");
+
+// products.shift();
+
+// products.splice(1, 1, "meyvə şirəsi");
+// console.log(products);
+// //task 7
+
+let numbers = [25, 10, 5, 90, 40, 70, 15];
+
+
+let max = Math.max(...numbers);
+let min = Math.min(...numbers);
+
+numbers = numbers.filter(n => n !== max && n !== min);
+
+
+numbers.sort((a, b) => a - b);
+
+
+numbers.unshift(2);   
+numbers.push(100);    
+
+console.log(numbers);
+//task 8
